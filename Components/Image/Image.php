@@ -10,6 +10,8 @@ use Sitegeist\Kaleidoscope\Cpx\Components\ImageSource\ImageSource;
 #[\Neos\Flow\Annotations\Proxy(false)]
 final readonly class Image implements _\ComponentInterface
 {
+    use _\ArtifactTraversal;
+
     private function __construct(
         private string $src,
         private ?string $srcset,
